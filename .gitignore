@@ -8,8 +8,11 @@ jd.txt
 
 # Output files
 outputs/
-*.txt
 *.json
+
+# Input data files (but keep requirements.txt)
+resume.txt
+jd.txt
 
 # Python
 __pycache__/
