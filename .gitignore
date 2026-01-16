@@ -14,6 +14,9 @@ outputs/
 resume.txt
 jd.txt
 
+# Unused files
+llm.py
+
 # Python
 __pycache__/
 *.py[cod]
